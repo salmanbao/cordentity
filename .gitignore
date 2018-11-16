@@ -14,3 +14,5 @@ out
 .idea
 logs
 **.iml
+config.bat
+node_modules
